@@ -1,0 +1,12 @@
+name: FuzzyCoalitionAnalyzer
+title: fuzzycoalitionanalyzer
+username: onurkaraman
+account: onurkaraman
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 16356256
+bundleId: 11374203
+url: https://onurkaraman.shinyapps.io/FuzzyCoalitionAnalyzer/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
