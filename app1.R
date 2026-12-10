@@ -178,7 +178,7 @@ ui <- fluidPage(
       
       hr(),
       
-      actionButton("calculate", "Calculate Fuzzy Shapley Values", 
+      actionButton("calculate", "Analyze", 
                    class = "btn-primary btn-block"),
       
       br(), br(),
@@ -200,7 +200,7 @@ ui <- fluidPage(
                      tableOutput("shapley_table")
                  ),
                  
-                 h4("Efficiency Check"),
+                 h4("Group Rationality Check"),
                  htmlOutput("efficiency_check"),
                  
                  h4("Critical α-Levels (Risk Thresholds)"),
@@ -434,11 +434,11 @@ server <- function(input, output, session) {
     
     if (abs(v_N_mid - sum_shapley_mid) < 0.1) {
       result <- paste0(result, 
-                       "<span style='color:green;font-weight:bold;'>✓ Efficiency property SATISFIED!</span><br>",
+                       "<span style='color:green;font-weight:bold;'>✓ Group Rationality is SATISFIED!</span><br>",
                        "The grand coalition payoff is fairly distributed among all players.")
     } else {
       result <- paste0(result,
-                       "<span style='color:orange;font-weight:bold;'>⚠ Efficiency property NOT satisfied. Check calculations.</span>")
+                       "<span style='color:orange;font-weight:bold;'>⚠ Group Rationality NOT satisfied. Check calculations.</span>")
     }
     
     HTML(paste0("<div style='background-color:#f5f5f5; padding:10px; border-radius:5px; font-family:monospace;'>", 
